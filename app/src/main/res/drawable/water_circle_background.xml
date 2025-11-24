@@ -1,0 +1,10 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/water_fill_clip"> <clip
+        android:clipOrientation="vertical"
+        android:gravity="bottom">
+        <shape android:shape="oval">
+            <solid android:color="@color/deep_blue" />
+        </shape>
+    </clip>
+    </item>
+</layer-list>
